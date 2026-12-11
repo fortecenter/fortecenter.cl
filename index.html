@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FORTE Center — Centro de kinesiología boutique en Las Condes</title>
-<meta name="claude:search" content="Sitio web de un centro de kinesiología boutique que mejora la salud a través de la fuerza y el movimiento. Presenta sus formatos 1:1 y 2:1, planes y precios, el equipo de kinesiólogos, una galería del espacio, preguntas frecuentes, horario y ubicación. Estilo oscuro con fotos reales del centro y acentos naranjos, como una landing page de estudio premium.">
+<meta name="claude:search" content="Sitio web de un centro de kinesiología boutique que mejora la salud a través de la fuerza y el movimiento. Presenta sus formatos 1:1 y 2:1, planes y precios, el equipo de kinesiólogos, una galería del espacio, preguntas frecuentes, un asistente de chat con botones, horario y ubicación. Estilo oscuro con fotos reales del centro y acentos naranjos, como una landing page de estudio premium.">
 <meta name="description" content="Centro de kinesiología boutique en Las Condes. Mejoramos tu salud a través de la fuerza y el movimiento, en sesiones 1:1 y 2:1 con kinesiólogos. Primera sesión con 50% de descuento.">
 <meta name="theme-color" content="#171C27">
 <meta property="og:title" content="FORTE Center — Centro de kinesiología boutique">
@@ -38,7 +38,7 @@ a{color:inherit}img{display:block;max-width:100%}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:700 17px/1 "Barlow Condensed";letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,background .2s}
 .btn:active{transform:scale(.97)}
 .btn.p{background:var(--or);color:#171C27}.btn.p:hover{background:var(--or2)}
-.btn.g{border-color:rgba(238,241,245,.35);color:var(--ink)}.btn.g:hover{background:rgba(238,241,245,.08)}
+.btn.g{border-color:rgba(238,241,245,.35);color:var(--ink);background:none}.btn.g:hover{background:rgba(238,241,245,.08)}
 :focus-visible{outline:2px solid var(--or);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -63,13 +63,13 @@ a{color:inherit}img{display:block;max-width:100%}
 </style>
 <nav class="nav" id="nav">
   <a class="logo" href="#top" aria-label="FORTE Center inicio"><img src="brand/logo-blanco.png" alt="FORTE"></a>
-  <ul><li><a href="#nosotros">Nosotros</a></li><li><a href="#planes">Planes</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#faq">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <ul><li><a href="#nosotros">Nosotros</a></li><li><a href="#planes">Planes</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#online">Online</a></li><li><a href="#faq">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul>
   <a class="btn p" data-wa="Hola FORTE! Quiero agendar mi sesión de prueba con 50% de descuento" href="#">Agendar prueba</a>
   <button class="burger" id="burger" aria-label="Abrir menú"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </nav>
 <div class="drawer" id="drawer" aria-hidden="true">
   <button class="x" id="dx" aria-label="Cerrar menú">×</button>
-  <a class="l" href="#nosotros">Nosotros</a><a class="l" href="#planes">Planes</a><a class="l" href="#equipo">Equipo</a><a class="l" href="#faq">Preguntas</a><a class="l" href="#contacto">Contacto</a>
+  <a class="l" href="#nosotros">Nosotros</a><a class="l" href="#planes">Planes</a><a class="l" href="#equipo">Equipo</a><a class="l" href="#online">Online</a><a class="l" href="#faq">Preguntas</a><a class="l" href="#contacto">Contacto</a>
   <a class="btn p" style="margin-top:24px" data-wa="Hola FORTE! Quiero agendar mi sesión de prueba con 50% de descuento" href="#">Agendar prueba · 50% off</a>
 </div>
 
@@ -108,7 +108,7 @@ a{color:inherit}img{display:block;max-width:100%}
     <div class="chips">
       <div><b>1:1</b>Kinesiólogo exclusivo</div>
       <div><b>2:1</b>Entrena en dupla</div>
-      <div><b>MÁX 2</b>Personas por sesión</div>
+      <div><b>VALLE</b>12 a 16 h a valor 2:1</div>
     </div>
   </div>
 </header>
@@ -117,13 +117,13 @@ a{color:inherit}img{display:block;max-width:100%}
 <style>
 .why{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,72px);align-items:center}
 .why .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5}
-.why .ph img{width:100%;height:100%;object-fit:cover}
+.why .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .pil{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid var(--line)}
 .pil li{display:grid;grid-template-columns:52px minmax(0,1fr);padding:20px 0;border-bottom:1px solid var(--line)}
 .pil i{font:400 26px/1 Recling;color:var(--or);font-style:normal;padding-top:2px}
 .pil h3{font-size:23px}
 .pil p{margin:4px 0 0;color:var(--mut);font-size:15px}
-@media(max-width:820px){.why{grid-template-columns:1fr}.why .ph{aspect-ratio:4/3}}
+@media(max-width:820px){.why{grid-template-columns:1fr}.why .ph{aspect-ratio:1/1}}
 </style>
 <section class="band" id="nosotros"><div class="wrap why">
   <div class="ph"><img src="img/forte-9543.jpg" alt="Kinesióloga corrigiendo la técnica de una alumna" loading="lazy"></div>
@@ -142,7 +142,7 @@ a{color:inherit}img{display:block;max-width:100%}
 <!-- PLANES -->
 <style>
 .fmt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
-.fc{position:relative;border-radius:20px;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;isolation:isolate;cursor:pointer;border:2px solid transparent;text-align:left;color:inherit;font:inherit;background:none}
+.fc{position:relative;border-radius:20px;overflow:hidden;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;isolation:isolate;cursor:pointer;border:2px solid transparent;text-align:left;color:inherit;font:inherit;background:none}
 .fc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
 .fc:hover img{transform:scale(1.04)}
 .fc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(23,28,39,.1) 20%,rgba(23,28,39,.92) 80%)}
@@ -170,15 +170,24 @@ a{color:inherit}img{display:block;max-width:100%}
 .trial h3{font-size:clamp(26px,2.8vw,34px)}
 .trial p{margin:8px 0 0;color:var(--mut);max-width:62ch}
 .trial p b{color:var(--ink);font-weight:600}
+.valle{margin-top:34px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-radius:22px;overflow:hidden;border:1px solid rgba(224,122,53,.5);background:linear-gradient(120deg,rgba(224,122,53,.16),rgba(224,122,53,.03) 60%)}
+.valle img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.vt{padding:clamp(24px,3.5vw,44px)}
+.vt h3{font-size:clamp(28px,3.2vw,40px)}
+.vt p{color:#D0D4DB;margin:12px 0 0;max-width:54ch}
+.vp{display:flex;align-items:baseline;gap:8px;margin-top:18px;color:var(--mut);font-size:15px}
+.vp b{font:800 40px/1 "Barlow Condensed";color:var(--ink)}
+.vb{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media(max-width:820px){.valle{grid-template-columns:1fr}.valle img{aspect-ratio:16/9;min-height:0}}
 @media(max-width:1000px){.pl{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.fmt{grid-template-columns:1fr}.fc{min-height:240px}.trial{grid-template-columns:1fr}}
+@media(max-width:620px){.fmt{grid-template-columns:1fr}.fc{min-height:300px}.trial{grid-template-columns:1fr}}
 @media(max-width:420px){.pl{grid-template-columns:1fr}.pc{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:center}.pc .pr{grid-column:1/-1;margin-top:14px}.pc .tt{grid-column:1/-1}}
 </style>
 <section class="band" id="planes" style="background:var(--bg2)"><div class="wrap">
   <span class="kick">Planes 2027</span>
   <h2>Elige cómo quieres entrenar</h2>
   <div class="fmt" id="fmt" role="group" aria-label="Formato">
-    <button class="fc" aria-pressed="true" data-v="1"><img src="img/forte-9669.jpg" alt="" loading="lazy"><span class="tag">Viendo precios</span><b>1:1</b><h3>Tú y tu kinesiólogo</h3><p>Atención exclusiva durante toda la sesión.</p></button>
+    <button class="fc" aria-pressed="true" data-v="1"><img src="img/forte-9669.jpg" alt="" loading="lazy" style="object-position:50% 62%"><span class="tag">Viendo precios</span><b>1:1</b><h3>Tú y tu kinesiólogo</h3><p>Atención exclusiva durante toda la sesión.</p></button>
     <button class="fc" aria-pressed="false" data-v="2"><img src="img/forte-9697.jpg" alt="" loading="lazy"><span class="tag">Viendo precios</span><b>2:1</b><h3>En dupla</h3><p>Con la persona que tú elijas, a menor valor por persona.</p></button>
   </div>
   <div class="ctl">
@@ -189,8 +198,18 @@ a{color:inherit}img{display:block;max-width:100%}
   </div>
   <div class="pl" id="pl"></div>
   <p class="note" id="note"></p>
+  <div class="valle">
+    <img src="img/forte-9774.jpg" alt="" loading="lazy">
+    <div class="vt">
+      <span class="kick">Horario Valle · lun a vie · 12:00 a 16:00</span>
+      <h3>La misma calidad FORTE, a valor 2:1</h3>
+      <p>Si puedes entrenar a mediodía, pagas el valor del formato 2:1 aunque vengas sin dupla. Mismos kinesiólogos, mismo plan personalizado, un precio más accesible.</p>
+      <div class="vp"><span>Desde</span><b>$134.900</b><span>/mes por persona, plan semestral</span></div>
+      <div class="vb"><a class="btn p" data-wa="Hola FORTE! Me interesa entrenar en horario Valle" href="#">Quiero horario Valle</a><button class="btn g" id="vprices" type="button">Ver precios Valle</button></div>
+    </div>
+  </div>
   <div class="trial">
-    <div><h3>Tu primera sesión con 50% off</h3><p>Ven a conocernos: te evaluamos y armamos tu plan. Pagas <b>$18.600</b> y ese monto se descuenta si tomas un plan. Clase suelta $37.200.</p><p style="color:var(--or2);font-weight:600;margin-top:10px">Trabajamos con cupos limitados por hora: reserva con anticipación.</p></div>
+    <div><h3>Tu primera sesión con 50% off</h3><p>Ven a conocernos: te evaluamos y armamos tu plan. Pagas <b>$16.000</b> y ese monto se descuenta si tomas un plan.</p><p style="color:var(--or2);font-weight:600;margin-top:10px">Trabajamos con cupos limitados por hora: reserva con anticipación.</p></div>
     <a class="btn p" data-wa="Hola FORTE! Quiero agendar mi sesión de prueba con 50% de descuento" href="#">Agendar prueba</a>
   </div>
 </div></section>
@@ -199,18 +218,18 @@ a{color:inherit}img{display:block;max-width:100%}
 <style>
 .team{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);margin-top:40px;align-items:center}
 .fnd{position:relative;border-radius:22px;overflow:hidden}
-.fnd img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.fnd img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%}
 .fnd div{position:absolute;inset:auto 0 0;padding:60px 22px 20px;background:linear-gradient(180deg,transparent,rgba(23,28,39,.95))}
 .fnd h3{font-size:28px}.fnd p{margin:4px 0 0;color:var(--mut);font-size:15px}
 .names{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;border-top:1px solid var(--line)}
 .names li{padding:16px 0;border-bottom:1px solid var(--line)}
 .names h3{font-size:22px}.names p{margin:2px 0 0;color:var(--mut);font-size:14px}
-@media(max-width:860px){.team{grid-template-columns:1fr}.fnd img{aspect-ratio:4/3}}
+@media(max-width:860px){.team{grid-template-columns:1fr}.fnd img{aspect-ratio:1/1}}
 @media(max-width:420px){.names{grid-template-columns:1fr}}
 </style>
 <section class="band" id="equipo"><div class="wrap">
   <span class="kick">Equipo</span>
-  <h2>Kinesiólogos especializados en fuerza</h2>
+  <h2>Kinesiólogos especializados en fuerza y acondicionamiento</h2>
   <div class="team">
     <div class="fnd"><img src="img/forte-9897.jpg" alt="Pablo Byers y Daniela García, fundadores de FORTE Center" loading="lazy"><div><h3>Pablo Byers &amp; Daniela García</h3><p>Kinesiólogos · Fundadores</p></div></div>
     <ul class="names" id="staff"></ul>
@@ -231,6 +250,31 @@ a{color:inherit}img{display:block;max-width:100%}
     <img src="img/forte-9918.jpg" alt="Letrero de neón FORTE" loading="lazy"><img src="img/forte-9765.jpg" alt="Kinesiólogo supervisando un ejercicio en rack" loading="lazy"><img src="img/forte-9822.jpg" alt="Alumna con mancuernas sobre la cabeza" loading="lazy"><img src="img/forte-9858.jpg" alt="Alumno en bicicleta de aire" loading="lazy"><img src="img/forte-9916.jpg" alt="Rack de fuerza y discos" loading="lazy"><img src="img/forte-9640.jpg" alt="Alumna entrenando en TRX" loading="lazy"><img src="img/forte-9774.jpg" alt="Alumnas entrenando" loading="lazy"><img src="img/forte-9678.jpg" alt="Alumno en SkiErg" loading="lazy">
   </div>
 </section>
+
+<!-- ONLINE -->
+<style>
+.onl{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);border-radius:24px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
+.onl .tx{padding:clamp(28px,4vw,56px)}
+.onl .tx p{color:var(--mut);margin:12px 0 0;max-width:52ch}
+.onl ul{list-style:none;margin:22px 0 26px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.onl li{display:flex;gap:10px;align-items:center;font:700 17px/1.2 "Barlow Condensed";text-transform:uppercase;letter-spacing:.03em}
+.onl li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--or);flex:none}
+.onl .tx .pr{color:var(--mut);font-size:15px;margin:0 0 24px}.onl .tx .pr b{color:var(--ink);font:800 26px/1 "Barlow Condensed"}
+.onl .im{position:relative;min-height:320px}.onl .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.onl .im span{position:absolute;left:18px;bottom:18px;background:rgba(23,28,39,.85);backdrop-filter:blur(6px);padding:10px 14px;border-radius:12px;font:700 14px/1.2 "Barlow Condensed";text-transform:uppercase;letter-spacing:.04em}
+@media(max-width:820px){.onl{grid-template-columns:1fr}.onl .im{min-height:240px;order:-1}}
+</style>
+<section class="band" id="online" style="padding-top:0"><div class="wrap onl">
+  <div class="tx">
+    <span class="kick">FORTE Programs · Entrenamiento online</span>
+    <h2>¿No puedes venir? Entrena con FORTE desde donde estés</h2>
+    <p>El mismo método y el mismo equipo, en un plan online de 4 semanas que recibes en una app, con seguimiento de tu coach.</p>
+    <ul><li>Running</li><li>HYROX</li><li>Híbrido</li><li>Fuerza</li></ul>
+    <p class="pr">Desde <b>$25.000</b> cada 4 semanas</p>
+    <a class="btn p" href="https://forteprograms.cl/?utm_source=fortecenter&amp;utm_medium=web&amp;utm_campaign=online" target="_blank" rel="noopener">Ver programas online</a>
+  </div>
+  <div class="im"><img src="img/forte-9550.jpg" alt="Neón FORTE sobre el rack" loading="lazy"><span>Para quienes viven fuera de Santiago o viajan</span></div>
+</div></section>
 
 <!-- FAQ -->
 <style>
@@ -256,7 +300,7 @@ a{color:inherit}img{display:block;max-width:100%}
 .dl dt{color:var(--or);font:700 14px/1.7 "Barlow Condensed";text-transform:uppercase;letter-spacing:.05em}
 .dl dd{margin:0}.dl a{text-decoration:none}
 .map{border-radius:20px;overflow:hidden;min-height:380px;background:var(--bg2);border:1px solid var(--line);position:relative}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .map .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;gap:16px;align-content:center}
 .map .ph img{width:110px;opacity:.85;margin:0 auto}
 @media(max-width:820px){.loc{grid-template-columns:1fr}.map{min-height:300px}}
@@ -276,6 +320,41 @@ a{color:inherit}img{display:block;max-width:100%}
   <div class="map" id="map"><div class="ph"><img src="brand/isotipo-blanco.png" alt=""><p style="margin:0;color:var(--mut)">Las Verbenas 9216, Las Condes</p><a class="btn g" href="https://www.google.com/maps/search/?api=1&query=Las+Verbenas+9216+Las+Condes" target="_blank" rel="noopener">Abrir en Google Maps</a></div></div>
 </div></section>
 
+
+<!-- ASISTENTE FORTE -->
+<style>
+.bot-l{position:fixed;left:18px;bottom:18px;z-index:45;display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;cursor:pointer;color:var(--ink)}
+.bot-l .ic{width:58px;height:58px;border-radius:50%;background:#0F131B;border:1.5px solid rgba(224,122,53,.7);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.bot-l .ic img{width:32px}
+.bot-l .bb{background:var(--ink);color:#171C27;font:700 15px/1.2 "Barlow Condensed";text-transform:uppercase;letter-spacing:.03em;padding:10px 14px;border-radius:14px 14px 14px 4px;box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0;transform:translateY(6px);transition:.4s;pointer-events:none}
+.bot-l.hint .bb{opacity:1;transform:none}
+.bot{position:fixed;left:18px;bottom:90px;z-index:70;width:min(380px,calc(100vw - 36px));height:min(560px,calc(100svh - 120px));background:#12161F;border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(12px) scale(.98);transform-origin:bottom left;pointer-events:none;transition:.25s}
+.bot.open{opacity:1;transform:none;pointer-events:auto}
+.bh2{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--bg2);border-bottom:1px solid var(--line)}
+.bh2 .av2{width:38px;height:38px;border-radius:50%;background:#0F131B;display:grid;place-items:center;border:1px solid rgba(224,122,53,.6)}
+.bh2 .av2 img{width:22px}
+.bh2 b{display:block;font:800 18px/1 "Barlow Condensed";text-transform:uppercase}
+.bh2 small{color:#5BD08A;font-size:13px}
+.bh2 button{margin-left:auto;background:none;border:0;color:var(--mut);font-size:26px;width:40px;height:40px;cursor:pointer}
+.bm{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:88%;padding:11px 14px;border-radius:16px 16px 16px 4px;background:var(--bg2);font-size:15px;line-height:1.5;animation:mi .25s ease}
+.msg.me{align-self:flex-end;background:var(--or);color:#171C27;border-radius:16px 16px 4px 16px;font-weight:600}
+.msg b{color:var(--or2)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px;animation:mi .25s ease}
+.opts button,.opts a{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(238,241,245,.25);background:none;color:var(--ink);font:600 14px/1 Barlow;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.opts button:hover{background:rgba(238,241,245,.08)}
+.opts .wa{background:#25D366;border-color:#25D366;color:#0B1A10;font-weight:700}
+.typing{display:flex;gap:4px;padding:14px;background:var(--bg2);border-radius:16px;width:58px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:tp 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{50%{opacity:.25}}@keyframes mi{from{opacity:0;transform:translateY(6px)}}
+@media(max-width:480px){.bot-l .bb{display:none}.bot{bottom:86px}}
+</style>
+<button class="bot-l" id="botL" aria-label="Abrir asistente FORTE"><span class="ic"><img src="brand/isotipo-blanco.png" alt=""></span><span class="bb">¿Te ayudo a elegir tu plan?</span></button>
+<div class="bot" id="bot" role="dialog" aria-label="Asistente FORTE" aria-hidden="true">
+  <div class="bh2"><span class="av2"><img src="brand/isotipo-blanco.png" alt=""></span><div><b>Asistente FORTE</b><small>● En línea</small></div><button id="botX" aria-label="Cerrar asistente">×</button></div>
+  <div class="bm" id="bm"></div>
+</div>
+
 <!-- FOOTER -->
 <style>
 footer{border-top:1px solid var(--line);padding:34px max(5vw,18px) 100px;color:var(--mut);font-size:14px}
@@ -287,7 +366,7 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}footer a{text-decoration:none}fo
 </style>
 <footer><div class="in">
   <div class="bh"><img src="brand/isotipo-blanco.png" alt="">Be happy, stay forte</div>
-  <nav><a href="https://www.instagram.com/fortecenter_" target="_blank" rel="noopener">Instagram</a><a href="https://forteprograms.cl" target="_blank" rel="noopener">Entrenamiento online</a><span>pablo@fortecenter.cl</span></nav>
+  <nav><a href="https://www.instagram.com/fortecenter_" target="_blank" rel="noopener">Instagram</a><a href="https://forteprograms.cl/?utm_source=fortecenter&amp;utm_medium=web&amp;utm_campaign=online" target="_blank" rel="noopener">Entrenamiento online</a><a href="mailto:info@fortecenter.cl">info@fortecenter.cl</a></nav>
   <span>© 2027 FORTE Center</span>
 </div></footer>
 <a class="fab" data-wa="Hola FORTE! Quiero más información" href="#" aria-label="Escríbenos por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
@@ -320,15 +399,16 @@ const S=[['Mercedes Sívori','Kinesióloga'],['Martín Torres','Kinesiólogo'],[
 document.getElementById('staff').innerHTML=S.map(([n,r])=>`<li><h3>${n}</h3><p>${r}</p></li>`).join('');
 
 const F=[
- ['¿Cómo es la sesión de prueba?','Es tu primera sesión, con 50% de descuento ($18.600). Te evaluamos, conocemos tu objetivo y te recomendamos el plan. Si te quedas, ese monto se descuenta del plan.'],
+ ['¿Cómo es la sesión de prueba?','Es tu primera sesión, con 50% de descuento: pagas $16.000. Te evaluamos, conocemos tu objetivo y te recomendamos el plan. Si te quedas, ese monto se descuenta del plan.'],
  ['¿Puedo entrenar si tengo una lesión o nunca he hecho fuerza?','Sí. Todo parte con una evaluación, y tu kinesiólogo adapta el plan a tu nivel y a tu historial de lesiones.'],
- ['¿Qué es el horario Valle?','Un beneficio para duplas 2:1, de lunes a viernes entre 12:00 y 16:00: si un día viene solo uno, la sesión se cobra solo a quien asistió.'],
+ ['¿Qué es el horario Valle?','Si entrenas de lunes a viernes entre 12:00 y 16:00, pagas el valor del formato 2:1 aunque vengas sin dupla. Mismo servicio, precio más accesible.'],
  ['¿Puedo congelar mi plan?','Sí, hasta 30 días adicionales sobre los días contratados.'],
  ['¿Preparan para HYROX?','Sí, para 1 o 2 personas. Se cobra como plan 1:1 o 2:1.'],
  ['¿Hay cupos disponibles?','Los cupos son limitados por hora, porque nunca entrenan más de 2 personas por kinesiólogo. Escríbenos por WhatsApp y te contamos qué horarios quedan.']
 ];
 document.getElementById('faqs').innerHTML=F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
+document.getElementById('vprices').onclick=()=>{const b=document.querySelector('#fmt [data-v="2"]');b.click();document.getElementById('ptitle').textContent='Precios 2:1 y horario Valle, por persona';document.getElementById('ptitle').scrollIntoView({behavior:'smooth',block:'center'});};
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener';});
 
 const nav=document.getElementById('nav');const onS=()=>nav.classList.toggle('on',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
@@ -344,11 +424,52 @@ const g=document.getElementById('gal');const mv=d=>g.scrollBy({left:d*g.clientWi
 document.getElementById('gp').onclick=()=>mv(-1);document.getElementById('gn').onclick=()=>mv(1);
 g.tabIndex=0;g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')mv(1);if(e.key==='ArrowLeft')mv(-1)});
 
+if(/(fortecenter\.cl|github\.io)$/.test(location.hostname)){
+  document.getElementById('map').innerHTML='<iframe title="Mapa FORTE Center" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=FORTE+Center,+Las+Verbenas+9216,+Las+Condes,+Santiago&output=embed"></iframe>';
+}
 if(/fortecenter\.cl$/.test(location.hostname)){
-  document.getElementById('map').innerHTML='<iframe title="Mapa FORTE Center" loading="lazy" src="https://www.google.com/maps?q=Las+Verbenas+9216,+Las+Condes,+Santiago&output=embed"></iframe>';
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init','1360509502560310');fbq('track','PageView');
 }
+}
+
+// Asistente FORTE
+{
+const bm=document.getElementById('bm'),bot=document.getElementById('bot'),bl=document.getElementById('botL');
+const WAN='56977478950',w=t=>`https://wa.me/${WAN}?text=${encodeURIComponent(t)}`,c=n=>'$'+n.toLocaleString('es-CL');
+const PR={'1':{2:[240000,218700],3:[316700,295400],4:[376200,354900],5:[423900,402600]},'2':{2:[166800,145500],3:[209300,188000],4:[239100,217800],5:[281600,260300]}};
+let started=false,q={};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function say(html){const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';bm.append(t);bm.scrollTop=bm.scrollHeight;await sleep(550);t.remove();const m=document.createElement('div');m.className='msg';m.innerHTML=html;bm.append(m);bm.scrollTop=bm.scrollHeight;}
+function me(t){const m=document.createElement('div');m.className='msg me';m.textContent=t;bm.append(m);}
+function opts(list){const o=document.createElement('div');o.className='opts';list.forEach(([label,fn,wa])=>{let el;if(wa){el=document.createElement('a');el.href=w(wa);el.target='_blank';el.rel='noopener';el.className='wa';}else{el=document.createElement('button');el.type='button';el.onclick=()=>{o.remove();me(label);fn();};}el.textContent=label;o.append(el);});bm.append(o);bm.scrollTop=bm.scrollHeight;}
+const WA_PRUEBA='Hola FORTE! Quiero agendar mi sesión de prueba con 50% de descuento';
+const end=(wa=WA_PRUEBA)=>opts([['Agendar por WhatsApp',null,wa],['Tengo otra pregunta',menu]]);
+async function menu(){await say('¿En qué más te puedo ayudar?');main();}
+function main(){opts([['¿Qué plan me conviene?',quiz],['Precios',precios],['Horario Valle',valle],['Sesión de prueba',prueba],['Horarios y ubicación',ubic],['Tengo una lesión',lesion],['Entrenar online',online],['Hablar con una persona',null,'Hola FORTE! Tengo una consulta']]);}
+async function precios(){await say('Valores <b>por persona, al mes</b>, con plan mensual:<br>· <b>1:1</b> desde '+c(240000)+'<br>· <b>2:1</b> desde '+c(166800)+'<br>Los planes trimestral y semestral salen más baratos por mes, y el semestral no paga matrícula ($75.000).');opts([['Ver tabla de precios',()=>{close();document.getElementById('planes').scrollIntoView({behavior:'smooth'});}],['¿Qué plan me conviene?',quiz],['Agendar por WhatsApp',null,WA_PRUEBA]]);}
+async function valle(){await say('Si entrenas de <b>lunes a viernes entre 12:00 y 16:00</b>, pagas el <b>valor 2:1</b> aunque vengas sin dupla.');await say('Mismos kinesiólogos y mismo plan personalizado, a un precio más accesible: desde <b>'+c(166800)+'/mes</b> en plan mensual.');end('Hola FORTE! Me interesa entrenar en horario Valle');}
+async function prueba(){await say('Tu primera sesión tiene <b>50% de descuento: $16.000</b>. Te evaluamos, conocemos tu objetivo y te recomendamos un plan.');await say('Si te quedas, esos $16.000 se descuentan de tu plan. Los cupos son limitados por hora, así que conviene reservar con tiempo.');end();}
+async function ubic(){await say('Estamos en <b>Las Verbenas 9216, Las Condes</b>, con estacionamiento gratuito.');await say('Horario: <b>lunes a viernes de 6:00 a 21:00</b> y <b>sábados de 9:00 a 13:00</b>.');const o=document.createElement('div');o.className='opts';o.innerHTML='<a href="https://www.google.com/maps/search/?api=1&query=Las+Verbenas+9216+Las+Condes" target="_blank" rel="noopener">Abrir en Google Maps</a>';bm.append(o);end();}
+async function lesion(){await say('Somos un equipo de <b>kinesiólogos</b>: en la sesión de prueba evaluamos tu caso y adaptamos el plan a tu lesión y a tu nivel.');await say('Si tu lesión es reciente o tienes dolor, cuéntanos por WhatsApp antes de venir y te orientamos.');end('Hola FORTE! Tengo una lesión y quiero saber si puedo entrenar con ustedes');}
+async function online(){await say('Si vives fuera de Santiago o viajas mucho, tienes <b>FORTE Programs</b>: planes online de running, HYROX, híbrido y fuerza, con el mismo método.');await say('Desde <b>$25.000</b> cada 4 semanas, con seguimiento de tu coach.');const o=document.createElement('div');o.className='opts';o.innerHTML='<a class="wa" href="https://forteprograms.cl/?utm_source=fortecenter&utm_medium=chatbot&utm_campaign=online" target="_blank" rel="noopener">Ver programas online</a>';bm.append(o);opts([['Tengo otra pregunta',menu]]);}
+async function quiz(){q={};await say('Te hago 3 preguntas rápidas. ¿Puedes entrenar de <b>lunes a viernes entre 12:00 y 16:00</b>?');opts([['Sí, a mediodía me acomoda',()=>{q.valle=true;q.f='2';freq();}],['No, otro horario',()=>{q.valle=false;solo();}]]);}
+async function solo(){await say('¿Quieres entrenar <b>solo</b> o con alguien (pareja, amigo, familiar)?');opts([['Solo, con atención exclusiva',()=>{q.f='1';freq();}],['Con alguien',()=>{q.f='2';freq();}]]);}
+async function freq(){await say('¿Cuántas veces por semana quieres entrenar?');opts([2,3,4,5].map(n=>[`${n} veces`,()=>{q.n=n;result();}]));}
+async function result(){const p=PR[q.f][q.n];const name=q.valle?'Horario Valle (valor 2:1)':(q.f==='1'?'Formato 1:1':'Formato 2:1');
+ await say(`Te recomiendo <b>${name}</b>, <b>${q.n} sesiones por semana</b>.`);
+ await say(`Valor por persona: <b>${c(p[1])}/mes</b> en plan trimestral, o ${c(p[0])} en plan mensual.${q.valle?' Lun a vie, 12:00 a 16:00.':''}`);
+ await say('Parte con tu <b>sesión de prueba a $16.000</b> y te armamos el plan.');
+ const msg=`Hola FORTE! El asistente me recomendó ${name}, ${q.n} sesiones por semana. Quiero agendar mi sesión de prueba con 50% de descuento.`;
+ opts([['Agendar mi prueba',null,msg],['Volver al inicio',menu]]);}
+async function start(){started=true;await say('¡Hola! 👋 Soy el asistente de <b>FORTE Center</b>.');await say('Te ayudo a elegir tu plan o a resolver tus dudas. ¿Qué necesitas?');main();}
+function open(){bot.classList.add('open');bot.setAttribute('aria-hidden','false');bl.classList.remove('hint');if(!started)start();}
+function close(){bot.classList.remove('open');bot.setAttribute('aria-hidden','true');}
+bl.onclick=()=>bot.classList.contains('open')?close():open();
+document.getElementById('botX').onclick=close;
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+setTimeout(()=>{if(!started)bl.classList.add('hint')},5000);
+setTimeout(()=>bl.classList.remove('hint'),14000);
 }
 </script>
 </body>
